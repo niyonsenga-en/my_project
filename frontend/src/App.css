@@ -1,0 +1,385 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.bottom-nav {
+  position: sticky;
+  top: 50px; 
+  width: 100%;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  z-index: 999;
+  
+}
+
+.bottom-nav .nav-links,
+.bottom-nav .social-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.bottom-nav .nav-links a,
+.bottom-nav .social-icons a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: sticky;
+}
+
+.bottom-nav .site-name {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+/* ==== HERO SECTION WITH MOVING BACKGROUND ==== */
+.hero {
+  position: relative;
+
+  overflow: hidden;
+  background-color: blue;
+width: 10px;
+}
+
+
+
+@keyframes moveUpDown {
+  0% { transform: translateY(0%); }
+  50% { transform: translateY(-25%); }
+  100% { transform: translateY(0%); }
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  padding: 0 20px;
+}
+
+.overlay h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.overlay p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.overlay button {
+  padding: 12px 24px;
+  font-size: 1em;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.overlay button:hover {
+  background: white;
+  color: black;
+}
+
+/* Optional global styles */
+i {
+  color: #fff;
+  margin-right: 8px;
+  display: flex;
+  gap: 20px;
+}
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* TOP BAR */
+.top-bar {
+  width: 100%;
+  height: 50px;
+  background-color: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  
+position: sticky;}
+
+.logo {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+/* BOTTOM NAV BAR */
+.bottom-nav {
+  width: 100%;
+  height: 70px;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  position: fixed;
+  top: 50px; /* right under the top bar */
+  left: 0;
+  z-index: 999;
+  position: sticky;
+}
+
+.bottom-nav .nav-links,
+.bottom-nav .social-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.bottom-nav .nav-links a,
+.bottom-nav .social-icons a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.bottom-nav .site-name {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+
+.home {
+  background-image: url("/image/bluessky.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 1400px;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Dark overlay on image */
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100%;
+  background: rgba(0,0,0,0.5);  /* semi-transparent black */
+  z-index: 0;
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  color: white;   /* ✅ make all text white */
+  max-width: 800px;
+  padding: 100px;
+  margin-top: 800px;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  color: white;   /* ✅ force paragraph to white */
+}
+
+.about-section
+{
+
+  width: 100vw;
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+background-color: blue;
+  
+}
+.about-text
+{
+  height: 300px;
+  width: 45vw;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.about-image
+{
+  height: 300px;
+  width: 45vw;
+padding: 20px;
+margin-right: 20px;
+ box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+}
+.about-image img
+{
+  height: 270px;
+  width: 45vw;
+  padding: 10px;
+  margin-right: -60px;
+}
+
+.card-container
+{
+  background-color:white;
+  width: 100%;
+  height: 500px;
+}
+.social-icons i
+{
+  color: white;
+}
+.card-container
+
+{
+  height:500px;
+  width: 100vw;
+  background-color:white;
+ 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  
+}
+
+.card-container
+{
+  background-color:white;
+  width: 100%;
+  height: 500px;
+}
+
+.card
+{
+  height:500px;
+  width: 400px;
+  background-color:white;
+  margin-left: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+ 
+
+  
+}
+.card-image
+{
+height: 200px;
+  width: 300px;
+  margin-left: 30px;
+  background-color: black;
+ 
+}
+.card-image img
+{
+  height: 200px;
+  width: 300px;
+ 
+}
+.card-text
+{
+  background-color: white;
+  height: 240px;
+  width: 300px;
+  color:black;
+  text-align: justify;
+  justify-content: center;
+  padding: 20px;
+  margin-left: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.card-container
+{
+  display: flex;
+  gap: 10px;
+}
+.card-staff h2{
+  color: black;
+  padding-left: 100px;
+}
+.bootom-information
+{
+  display: flex;
+  justify-content: space-between;
+  background-color: gray;
+  height: 400px;
+}
+
+  .info-container
+  {
+    display: flex;
+    justify-content: space-between;
+     justify-content: space-between;
+  }
+
+  .title
+  {
+    color: white;
+    padding: 10px;
+    font-size: 8px;
+  }
+  .left-menu li a
+  {
+    text-decoration: none;
+    list-style: none;
+    color: white;
+    padding: 10px;
+  }
+  .icons
+  {
+    padding: 10px;
+    color: white;
+    justify-content: space-between;
+  }
+  .logo-information li 
+  {
+    text-decoration: none;
+    list-style: none;
+    padding: 10px;
+  }
+  .map-container iframe {
+
+  height: 450px;
+ 
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+ width: 630px;
+ margin-right: 4;
+
+}
+.footer-container
+{
+  height: 50px;
+  background-color: #333;
+}
